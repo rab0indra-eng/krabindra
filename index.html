@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name | Graphic Designer & Brand Identity</title>
+<meta name="description" content="Freelance graphic designer specialising in brand identity, posters, packaging and illustration.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F6F7FA; --white:#fff; --ink:#0E1224; --muted:#5C6378; --line:#E2E5EE;
+  --blue:#2B4BFF; --blue-d:#1F38D6; --tint:#E7EBFF; --r:14px;
+  --display:'Bricolage Grotesque',system-ui,sans-serif; --body:'DM Sans',system-ui,sans-serif;
+  --wrap:1240px; --pad:clamp(1.2rem,4vw,2.5rem);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:var(--wrap);margin:auto;padding:0 var(--pad)}
+h1,h2,h3{font-family:var(--display);line-height:1.05;letter-spacing:-.03em}
+h2{font-size:clamp(2rem,4.5vw,3.2rem);font-weight:800}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.5rem;border-radius:99px;font-weight:700;text-decoration:none;border:2px solid var(--ink);transition:.2s;cursor:pointer;font-family:inherit;font-size:1rem;background:none;color:var(--ink)}
+.btn:hover{background:var(--ink);color:#fff}
+.btn.fill{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn.fill:hover{background:var(--blue-d);border-color:var(--blue-d)}
+
+/* nav */
+header{position:sticky;top:0;z-index:20;background:rgba(246,247,250,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{font:800 1.3rem var(--display);text-decoration:none;letter-spacing:-.03em}
+.logo span{color:var(--blue)}
+nav{display:flex;align-items:center;gap:2rem}
+nav a:not(.btn){text-decoration:none;font-weight:500;color:var(--muted)}
+nav a:not(.btn):hover{color:var(--ink)}
+nav .btn{padding:.55rem 1.2rem}
+
+/* hero */
+.hero{padding:clamp(3rem,8vw,6.5rem) 0 clamp(3rem,6vw,5rem)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.avail{display:inline-flex;align-items:center;gap:.6rem;background:var(--white);border:1px solid var(--line);padding:.4rem 1rem;border-radius:99px;font-size:.92rem;font-weight:500;margin-bottom:1.6rem}
+.avail i{width:9px;height:9px;border-radius:50%;background:#16B364;box-shadow:0 0 0 4px #16b36425}
+.hero h1{font-size:clamp(2.8rem,6.6vw,5.4rem);font-weight:800}
+.hero h1 em{font-style:normal;color:var(--blue)}
+.hero p.lead{margin:1.5rem 0 2rem;max-width:30rem;color:var(--muted);font-size:1.18rem}
+.hero .cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.stats{display:flex;gap:2.5rem;margin-top:3rem;padding-top:1.8rem;border-top:1px solid var(--line)}
+.stats b{display:block;font:800 2rem var(--display);letter-spacing:-.03em}
+.stats span{color:var(--muted);font-size:.95rem}
+.collage{position:relative;aspect-ratio:1/1.05}
+.collage figure{position:absolute;border-radius:var(--r);overflow:hidden;box-shadow:0 24px 50px -20px rgba(14,18,36,.35);background:var(--tint)}
+.collage figure img{width:100%;height:100%;object-fit:cover}
+.collage .c1{inset:0 22% 30% 0;animation:float 7s ease-in-out infinite}
+.collage .c2{inset:22% 0 0 34%;animation:float 7s ease-in-out -3s infinite}
+.collage .c3{width:34%;aspect-ratio:1;left:2%;bottom:2%;animation:float 7s ease-in-out -5s infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+
+/* work */
+section{padding:clamp(3.5rem,7vw,6rem) 0}
+.head{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:1.5rem;margin-bottom:2.2rem}
+.head p{color:var(--muted);max-width:28rem;margin-top:.7rem}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem}
+.filters button{font:500 .95rem var(--body);padding:.5rem 1.1rem;border-radius:99px;border:1px solid var(--line);background:var(--white);color:var(--ink);cursor:pointer;transition:.2s}
+.filters button:hover{border-color:var(--ink)}
+.filters button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.tile{position:relative;border:0;padding:0;cursor:pointer;text-align:left;border-radius:var(--r);overflow:hidden;background:var(--tint);aspect-ratio:4/3.4;display:block;font:inherit;color:#fff}
+.tile.wide{grid-column:span 2;aspect-ratio:auto}
+.tile.tall{grid-row:span 2;aspect-ratio:auto}
+.tile[hidden]{display:none}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.tile:hover img,.tile:focus-visible img{transform:scale(1.06)}
+.tile .ov{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:1.3rem;background:linear-gradient(to top,rgba(14,18,36,.82),rgba(14,18,36,0) 55%);opacity:0;transition:opacity .3s}
+.tile:hover .ov,.tile:focus-visible .ov{opacity:1}
+.ov strong{font:700 1.25rem var(--display);letter-spacing:-.02em}
+.ov span{font-size:.92rem;opacity:.85}
+@media(hover:none){.tile .ov{opacity:1}}
+
+/* services */
+.services{background:var(--white);border-block:1px solid var(--line)}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;margin-top:2.5rem}
+.svc div{padding:1.6rem;border-radius:var(--r);background:var(--bg);border:1px solid var(--line)}
+.svc svg{width:30px;height:30px;stroke:var(--blue);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:1.1rem}
+.svc h3{font-size:1.3rem;margin-bottom:.5rem}
+.svc p{color:var(--muted);font-size:.98rem;line-height:1.55}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+.portrait{aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;background:var(--tint)}
+.portrait img{width:100%;height:100%;object-fit:cover}
+.about p{color:var(--muted);margin-top:1.2rem;max-width:36rem}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.6rem}
+.tools span{background:var(--tint);color:var(--blue-d);font-weight:500;font-size:.92rem;padding:.3rem .9rem;border-radius:99px}
+
+/* quote */
+.quote{background:var(--ink);color:#fff;text-align:center}
+.quote blockquote{font:700 clamp(1.5rem,3.2vw,2.5rem)/1.25 var(--display);letter-spacing:-.02em;max-width:52rem;margin:auto}
+.quote cite{display:block;margin-top:1.5rem;font-style:normal;color:#aab2d6}
+
+/* contact */
+.contact .box{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);background:var(--white);border:1px solid var(--line);border-radius:22px;padding:clamp(1.5rem,5vw,4rem)}
+.contact .box>div>p{color:var(--muted);margin:1rem 0 1.6rem}
+.contact a.mail{font:700 1.3rem var(--display);color:var(--blue);text-decoration:none}
+form{display:grid;gap:1rem}
+label{font-weight:500;font-size:.95rem;display:grid;gap:.35rem}
+input,textarea,select{font:inherit;padding:.8rem 1rem;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
+textarea{min-height:120px;resize:vertical}
+footer{padding:2rem 0 2.5rem;color:var(--muted);font-size:.95rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+footer a{margin-left:1.2rem;text-decoration:none}footer a:hover{color:var(--blue)}
+
+/* lightbox */
+dialog{border:0;background:transparent;max-width:none;max-height:none;width:100%;height:100%}
+dialog::backdrop{background:rgba(10,12,26,.94)}
+.lb{height:100%;display:grid;grid-template-columns:1fr 320px;gap:2rem;align-items:center;padding:2rem 4.5rem;color:#fff}
+.lb img{max-height:86vh;max-width:100%;margin:auto;border-radius:10px;animation:pop .3s ease}
+@keyframes pop{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
+.lb h3{font-size:2rem;margin-bottom:.4rem}
+.lb small{color:#aab2d6;font-size:1rem}
+.lb p{margin-top:1rem;color:#d4d8ee;font-size:1rem}
+.lb button{position:fixed;background:rgba(255,255,255,.12);border:0;color:#fff;width:3rem;height:3rem;border-radius:50%;font-size:1.5rem;cursor:pointer;transition:.2s}
+.lb button:hover{background:var(--blue)}
+.lb .x{top:1.2rem;right:1.2rem}.lb .pv{left:1rem;top:50%}.lb .nx{right:1rem;top:50%}
+
+@media(max-width:980px){
+  .hero .wrap,.about .wrap,.contact .box{grid-template-columns:1fr}
+  .grid{grid-template-columns:repeat(2,1fr)}.svc{grid-template-columns:repeat(2,1fr)}
+  .collage{max-width:520px}.portrait{max-width:380px}
+  .lb{grid-template-columns:1fr;padding:4.5rem 1rem 1rem;align-content:center}.lb img{max-height:62vh}
+  .lb .pv,.lb .nx{top:auto;bottom:1rem}
+}
+@media(max-width:620px){
+  nav a:not(.btn){display:none}
+  .grid,.svc{grid-template-columns:1fr}.tile.wide{grid-column:auto}.tile.tall{grid-row:auto}.tile{aspect-ratio:4/3.4!important}
+  .stats{gap:1.5rem}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">Your Name<span>.</span></a>
+    <nav>
+      <a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a>
+      <a class="btn fill" href="#contact">Hire me</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <div class="avail"><i></i>Available for new projects</div>
+        <h1>Brand design that gets <em>noticed</em> and remembered.</h1>
+        <p class="lead">I’m a graphic designer who helps startups, studios and creators turn ideas into sharp, memorable visuals.</p>
+        <div class="cta">
+          <a class="btn fill" href="#work">View my work</a>
+          <a class="btn" href="#contact">Start a project</a>
+        </div>
+        <div class="stats">
+          <div><b>6+</b><span>Years experience</span></div>
+          <div><b>120</b><span>Projects delivered</span></div>
+          <div><b>45</b><span>Happy clients</span></div>
+        </div>
+      </div>
+      <div class="collage" aria-hidden="true">
+        <figure class="c1"><img data-art="0" data-r="1.2" alt=""></figure>
+        <figure class="c2"><img data-art="1" data-r="0.9" alt=""></figure>
+        <figure class="c3"><img data-art="2" data-r="1" alt=""></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" style="padding-top:2rem">
+    <div class="wrap">
+      <div class="head">
+        <div><h2>Selected work</h2><p>A look at recent branding, poster and illustration projects. Click any piece to see it larger.</p></div>
+        <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+      </div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <h2>What I can do for you</h2>
+      <div class="svc">
+        <div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg><h3>Brand identity</h3><p>Logos, colour systems, typography and guidelines that make your brand consistent everywhere.</p></div>
+        <div><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6"/></svg><h3>Posters & print</h3><p>Posters, flyers, brochures and menus that look great on a wall and in a hand.</p></div>
+        <div><svg viewBox="0 0 24 24"><path d="M12 3l9 5v8l-9 5-9-5V8z"/><path d="M12 12l9-4M12 12v9M12 12L3 8"/></svg><h3>Packaging</h3><p>Labels and boxes that stand out on the shelf and tell your product’s story.</p></div>
+        <div><svg viewBox="0 0 24 24"><path d="M4 20c4-1 6-5 8-9s5-6 8-7c-1 3-3 6-7 8s-7 4-9 8z"/></svg><h3>Illustration</h3><p>Custom artwork and social media graphics with a style that is yours alone.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap">
+      <div class="portrait"><img data-art="3" data-r="0.8" data-src="images/portrait.jpg" alt="Portrait of Your Name"></div>
+      <div>
+        <h2>Hi, I’m Your Name.</h2>
+        <p>I’m a freelance graphic designer based in Kathmandu, working with clients around the world. I believe good design is simple, honest and built around a clear idea.</p>
+        <p>Every project starts with listening. I learn about your audience and goals first, then design something that feels right and works hard for you. Replace this text with your own story.</p>
+        <div class="tools"><span>Adobe Illustrator</span><span>Photoshop</span><span>InDesign</span><span>Figma</span><span>Procreate</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote">
+    <div class="wrap">
+      <blockquote>“Working together was effortless. Our new brand looks professional, and customers notice it straight away.”</blockquote>
+      <cite>Client Name, Founder at Company</cite>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="box">
+        <div>
+          <h2>Let’s make something great.</h2>
+          <p>Tell me about your project and I’ll reply within 24 hours.</p>
+          <a class="mail" href="mailto:you@example.com">you@example.com</a>
+        </div>
+        <form id="form">
+          <label>Your name<input name="name" required autocomplete="name"></label>
+          <label>Your email<input type="email" name="email" required autocomplete="email"></label>
+          <label>Project type
+            <select name="type"><option>Brand identity</option><option>Poster or print</option><option>Packaging</option><option>Illustration</option><option>Something else</option></select>
+          </label>
+          <label>Message<textarea name="msg" required></textarea></label>
+          <button class="btn fill" type="submit">Send message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr"></span> Your Name. All rights reserved.</span>
+    <span><a href="https://instagram.com/yourhandle">Instagram</a><a href="https://behance.net/yourhandle">Behance</a><a href="https://dribbble.com/yourhandle">Dribbble</a><a href="https://linkedin.com/in/yourhandle">LinkedIn</a></span>
+  </div>
+</footer>
+
+<dialog id="lb" aria-label="Project viewer">
+  <div class="lb">
+    <button class="x" aria-label="Close">×</button>
+    <button class="pv" aria-label="Previous project">‹</button>
+    <img id="lbImg" alt="">
+    <div><h3 id="lbT"></h3><small id="lbM"></small><p id="lbD"></p></div>
+    <button class="nx" aria-label="Next project">›</button>
+  </div>
+</dialog>
+
+<script>
+/* ============ EDIT YOUR ARTWORKS HERE ============
+   Put images in an "images" folder, then add one line per project.
+   size: "" (normal), "wide" (2 columns) or "tall" (2 rows)
+   Missing images show a placeholder automatically. */
+const works = [
+  { title:"Harbour Coffee",    category:"Branding",     year:2026, src:"images/harbour-coffee.jpg", size:"wide", desc:"Full identity for a specialty coffee roaster: logo, packaging and menu." },
+  { title:"Night Market",      category:"Posters",      year:2026, src:"images/night-market.jpg",   size:"tall", desc:"Poster series for a street food festival." },
+  { title:"Paper Birds",       category:"Illustration", year:2025, src:"images/paper-birds.jpg",    size:"",     desc:"Editorial illustration exploring cut-paper textures." },
+  { title:"Loom Studio",       category:"Branding",     year:2025, src:"images/loom-studio.jpg",    size:"",     desc:"Logo and brand system for a textile design studio." },
+  { title:"Jazz in the Park",  category:"Posters",      year:2025, src:"images/jazz-park.jpg",      size:"",     desc:"Event poster and social media kit." },
+  { title:"Tea Series",        category:"Packaging",    year:2024, src:"images/tea-series.jpg",     size:"wide", desc:"Packaging for a range of six single-origin teas." },
+  { title:"Wild Garden",       category:"Illustration", year:2024, src:"images/wild-garden.jpg",    size:"",     desc:"Botanical pattern collection for wallpaper." },
+  { title:"Solstice Festival", category:"Posters",      year:2024, src:"images/solstice.jpg",       size:"",     desc:"Identity and poster for a summer music festival." }
+];
+
+const palettes=[["#2B4BFF","#FF5C7A","#FFD84D"],["#0E1224","#FF5C7A","#F6F7FA"],["#0FA37F","#0E1224","#FFD84D"],["#FF8A3D","#2B4BFF","#F6F7FA"],["#FFD84D","#0E1224","#2B4BFF"]];
+function art(i,r){
+  const w=800,h=Math.round(w/r),p=palettes[i%palettes.length];
+  const s=[`<circle cx="${w*.66}" cy="${h*.4}" r="${w*.27}" fill="${p[1]}"/><rect x="${w*.1}" y="${h*.56}" width="${w*.5}" height="${h*.3}" fill="${p[2]}"/>`,
+  `<rect x="${w*.12}" y="${h*.1}" width="${w*.42}" height="${w*.42}" rx="${w*.21}" fill="${p[1]}"/><circle cx="${w*.62}" cy="${h*.68}" r="${w*.22}" fill="${p[2]}"/>`,
+  `<path d="M0 ${h*.72}Q${w*.5} ${h*.2} ${w} ${h*.72}V${h}H0Z" fill="${p[1]}"/><circle cx="${w*.3}" cy="${h*.3}" r="${w*.14}" fill="${p[2]}"/>`][i%3];
+  return "data:image/svg+xml;charset=utf-8,"+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}"><rect width="${w}" height="${h}" fill="${p[0]}"/>${s}</svg>`);
+}
+function load(img,src,i,r){img.onerror=()=>{img.onerror=null;img.src=art(i,r)};img.src=src||art(i,r)}
+
+/* hero collage + portrait (uses your first works if available) */
+document.querySelectorAll("[data-art]").forEach(img=>{
+  const i=+img.dataset.art, w=works[i];
+  load(img, img.dataset.src || (w&&w.src), i+2, +img.dataset.r);
+});
+
+/* gallery */
+const grid=document.getElementById("grid"), filters=document.getElementById("filters");
+let visible=works.map((_,i)=>i);
+works.forEach((w,i)=>{
+  const b=document.createElement("button");
+  b.className="tile "+w.size; b.dataset.cat=w.category; b.dataset.i=i;
+  b.setAttribute("aria-label","View "+w.title);
+  b.innerHTML=`<img loading="lazy" alt="${w.title}, ${w.category} project"><span class="ov"><strong>${w.title}</strong><span>${w.category} · ${w.year}</span></span>`;
+  load(b.querySelector("img"),w.src,i,w.size==="wide"?1.6:w.size==="tall"?.8:1.2);
+  b.onclick=()=>openLb(i);
+  grid.appendChild(b);
+});
+["All",...new Set(works.map(w=>w.category))].forEach((c,n)=>{
+  const b=document.createElement("button"); b.textContent=c; b.setAttribute("aria-pressed",n===0);
+  b.onclick=()=>{
+    [...filters.children].forEach(x=>x.setAttribute("aria-pressed",x===b));
+    visible=[];
+    grid.querySelectorAll(".tile").forEach(t=>{const s=c==="All"||t.dataset.cat===c;t.hidden=!s;if(s)visible.push(+t.dataset.i)});
+  };
+  filters.appendChild(b);
+});
+
+/* lightbox */
+const lb=document.getElementById("lb"); let cur=0;
+function show(i){
+  cur=i; const w=works[i], im=grid.children[i].querySelector("img");
+  const L=document.getElementById("lbImg"); L.src=im.src; L.alt=im.alt;
+  document.getElementById("lbT").textContent=w.title;
+  document.getElementById("lbM").textContent=w.category+" · "+w.year;
+  document.getElementById("lbD").textContent=w.desc||"";
+}
+function openLb(i){show(i);lb.showModal()}
+function step(d){const p=visible.indexOf(cur);show(visible[(p+d+visible.length)%visible.length])}
+lb.querySelector(".x").onclick=()=>lb.close();
+lb.querySelector(".pv").onclick=()=>step(-1);
+lb.querySelector(".nx").onclick=()=>step(1);
+lb.addEventListener("click",e=>{if(e.target===lb||e.target.classList.contains("lb"))lb.close()});
+lb.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")step(-1);if(e.key==="ArrowRight")step(1)});
+
+/* contact form opens the visitor's email app (replace with Formspree for direct delivery) */
+document.getElementById("form").addEventListener("submit",e=>{
+  e.preventDefault(); const f=new FormData(e.target);
+  location.href="mailto:you@example.com?subject="+encodeURIComponent(f.get("type")+" enquiry from "+f.get("name"))+"&body="+encodeURIComponent(f.get("msg")+"\n\n"+f.get("name")+"\n"+f.get("email"));
+});
+document.getElementById("yr").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
